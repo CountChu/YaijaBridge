@@ -1,0 +1,26 @@
+- packageName: CourseCrawlUm
+  appName: crawl
+  appExpandedName: crawl
+  appDescription: The app crawls courses from Udemy.
+  usages:
+    - python crawl.py -c config.yaml COMMAND
+  template:
+    python: temp-02.py
+    config: temp-02.yaml
+    pythonCommand: temp-02-cmd.py
+  prompt: prompt-01.md
+
+  templateParams:
+    commands:
+    - name: list
+      usages:
+        - python crawl.py list
+        - '    The command lists all courses.'
+        - python crawl.py list --pending
+        - '    The command lists pending courses.'
+    - name: parse
+      usages:
+        - python crawl.py parse -i index
+        - '    The command parses a course by index.'
+
+

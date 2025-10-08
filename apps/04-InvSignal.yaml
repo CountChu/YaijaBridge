@@ -1,0 +1,20 @@
+- packageName: InvSignal
+  appName: signal
+  appExpandedName: Signal 
+  appDescription: The app make signals from technical analysis of stocks.
+  usages:
+    - python signal.py -c config.yaml COMMAND
+  template: 
+    python: temp-02.py
+    config: temp-02.yaml
+    pythonCommand: temp-02-cmd.py
+  prompt: prompt-01.md
+  
+  templateParams:
+    commands: 
+    - name: bbands
+      usages:
+        - python signal.py bbands --quiet
+    - name: kd
+      usages:
+        - python signal.py kd --quiet        

@@ -1,0 +1,26 @@
+- packageName: CoursePostWork
+  appName: convert
+  appExpandedName: convert
+  appDescription: The app converts course.json into course.md and course.txt.
+  usages:
+    - python convert.py -c config.yaml COMMAND
+  template:
+    python: temp-03.py
+    config: temp-03.yaml
+    pythonCommand: temp-03-cmd.py
+  prompt: prompt-01.md
+
+  templateParams:
+    commands:
+    - name: list
+      usages:
+        - python convert.py list
+        - '    The command lists all courses.'
+        - python convert.py list --pending
+        - '    The command lists pending courses.'
+    - name: handle
+      usages:
+        - python convert.py handle -n number
+        - '    The command converts a course.json by number.'
+
+

@@ -1,0 +1,19 @@
+- packageName: InvSim
+  appName: sim
+  appExpandedName: Simulator 
+  appDescription: The app simulates performance of stcok investment.
+  usages:
+    - python acpi.py -c config.yaml COMMAND
+  template: 
+    python: temp-02.py
+    config: temp-02.yaml
+    pythonCommand: temp-02-cmd.py
+  prompt: prompt-01.md
+  
+  templateParams:
+    commands: 
+    - name: perf
+      usages:
+        - python sim.py perf -h Holding-ID
+        - 'Example: python sim.py perf -h 台達電.BS'
+

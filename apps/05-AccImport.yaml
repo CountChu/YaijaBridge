@@ -1,0 +1,28 @@
+- packageName: AccImport
+  appName: import
+  appExpandedName: Import 
+  appDescription: The app import ledger into a csv file.
+  usages:
+    - python import.py -c config.yaml COMMAND
+  template: 
+    python: temp-02.py
+    config: temp-02.yaml
+    pythonCommand: temp-02-cmd.py
+  prompt: prompt-01.md
+  
+  templateParams:
+    commands: 
+    - name: hnb
+      usages:
+        - python import.py hnb -a 9352 -d 241005-241231
+        - python import.py hnb -a 9080 -d 241005-241231
+    - name: dbs-card
+      usages:
+        - python import.py dbs-card -m 2310    
+    - name: cmb 
+      usages:
+        - python import.py cmb -a 8093 -d 231212-240718
+        - python import.py cmb -a 3862 -d 231212-240718
+    - name: feib-card 
+      usages:
+        - python import.py feib-card -m 2308

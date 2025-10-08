@@ -1,0 +1,28 @@
+- packageName: AccAssort
+  appName: assort
+  appExpandedName: Assort 
+  appDescription: The app classifiers ledger for checking.
+  usages:
+    - python assort.py -c config.yaml COMMAND
+  template: 
+    python: temp-02.py
+    config: temp-02.yaml
+    pythonCommand: temp-02-cmd.py
+  prompt: prompt-01.md
+  
+  templateParams:
+    commands: 
+    - name: hnb
+      usages:
+        - python assort.py hnb -a 9352 -d 241005-241231
+        - python assort.py hnb -a 9080 -d 241005-241231
+    - name: dbs-card
+      usages:
+        - python assort.py dbs-card -m 2310    
+    - name: cmb 
+      usages:
+        - python assort.py cmb -a 8093 -d 231212-240718
+        - python assort.py cmb -a 3862 -d 231212-240718
+    - name: feib-card 
+      usages:
+        - python assort.py feib-card -m 2308

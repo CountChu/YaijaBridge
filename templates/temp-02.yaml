@@ -1,0 +1,8 @@
+cmd:
+{%- for command in commands %}
+  {{command.name}}:
+    input: 
+      table: dummy1
+    output:
+      table: dummy2
+{% endfor %}

@@ -1,0 +1,7 @@
+home: ../
+templatesDir: templates
+promptsDir: prompts
+appsDir: apps
+buildDir: build
+authorEmail: visualge@gmail.com
+authorName: Count Chu

@@ -1,0 +1,27 @@
+- packageName: AcpiTablesTool
+  appName: acpi
+  appExpandedName: ACPI 
+  appDescription: The app downloads ACPI tables and exports them to ADO shared parameter sets.
+  usages:
+    - python acpi.py -c config.yaml COMMAND
+  template: 
+    python: temp-02.py
+    config: temp-02.yaml
+    pythonCommand: temp-02-cmd.py
+  prompt: prompt-01.md
+  
+  templateParams:
+    commands: 
+    - name: dump
+      usages:
+        - python acpi.py dump -p Part-Number -f Flavor -t ACPI-Table 
+        - '-p is required'
+        - 'Example: python acpi.py dump -p M1323965 -f EA -t SLIT'
+    - name: check 
+      usages:
+        - python acpi.py check -p Part-Number -f Flavor -t ACPI-Table 
+        - 'Example: python check.py check -p M1323965 -f EA -t SLIT'
+    - name: export 
+      usages:
+        - python acpi.py export -t ACPI-Table
+        - 'Example: python acpi.py export -t SLIT' 

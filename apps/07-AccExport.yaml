@@ -1,0 +1,28 @@
+- packageName: AccExport
+  appName: export
+  appExpandedName: Export 
+  appDescription: The app exports ledger to Money Pro.
+  usages:
+    - python export.py -c config.yaml COMMAND
+  template: 
+    python: temp-02.py
+    config: temp-02.yaml
+    pythonCommand: temp-02-cmd.py
+  prompt: prompt-01.md
+  
+  templateParams:
+    commands: 
+    - name: hnb
+      usages:
+        - python export.py hnb -a 9352 -d 241005-241231
+        - python export.py hnb -a 9080 -d 241005-241231
+    - name: dbs-card
+      usages:
+        - python export.py dbs-card -m 2310    
+    - name: cmb 
+      usages:
+        - python export.py cmb -a 8093 -d 231212-240718
+        - python export.py cmb -a 3862 -d 231212-240718
+    - name: feib-card 
+      usages:
+        - python export.py feib-card -m 2308

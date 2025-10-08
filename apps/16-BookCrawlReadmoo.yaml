@@ -1,0 +1,22 @@
+- packageName: BookCrawlReadmoo
+  appName: crawl
+  appExpandedName: crawl
+  appDescription: The app crawls books information from Readmoo.
+  usages:
+    - python crawl.py -c config.yaml COMMAND
+  template:
+    python: temp-03.py
+    config: temp-03.yaml
+    pythonCommand: temp-03-cmd.py
+  prompt: prompt-01.md
+
+  templateParams:
+    commands:
+    - name: readings
+      usages:
+        - python crawl.py readings
+        - '    The command crawls readings from Readmoo.'
+    - name: hightlights
+      usages:
+        - python crawl.py hightlights
+        - '    The command crawls hightlights of books from Readmoo.'

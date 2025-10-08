@@ -1,0 +1,23 @@
+- packageName: BookCrawl
+  appName: crawl
+  appExpandedName: crawl
+  appDescription: The app crawls content of the book.
+  usages:
+    - python crawl.py -c config.yaml COMMAND
+  template:
+    python: temp-03.py
+    config: temp-03.yaml
+    pythonCommand: temp-03-cmd.py
+  prompt: prompt-01.md
+
+  templateParams:
+    commands:
+    - name: eslite
+      usages:
+        - python crawl.py eslite -s source -n number-list
+        - '    The command crawls contents of the books from eslite by number list.'
+        - '    -s source: The source of the books, e.g., Readmoo, Library, ...'
+        - '    -n number-list: The list of book numbers, e.g., "137 138 139 140 141 142 143".'
+
+
+

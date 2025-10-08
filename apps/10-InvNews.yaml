@@ -1,0 +1,21 @@
+- packageName: InvNews
+  appName: news
+  appExpandedName: News 
+  appDescription: The app craw news about stcok investment.
+  usages:
+    - python news.py -c config.yaml COMMAND
+  template: 
+    python: temp-02.py
+    config: temp-02.yaml
+    pythonCommand: temp-02-cmd.py
+  prompt: prompt-01.md
+  
+  templateParams:
+    commands: 
+    - name: crawl
+      usages:
+        - python news.py crawl -s source
+        - 'Example:'
+        - '        python news.py crawl -s yf' 
+        - '        yf is Yahoo Finance' 
+

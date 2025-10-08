@@ -1,0 +1,43 @@
+- packageName: InvCrawlNew
+  appName: crawl 
+  appExpandedName: Crawl 
+  appDescription: The app crawls stocks information from Web.
+  usages:
+    - python crawl.py -c config.yaml COMMAND
+  template: 
+    python: temp-02.py
+    config: temp-02.yaml
+    pythonCommand: temp-02-cmd.py
+  prompt: prompt-01.md
+
+  templateParams:
+    commands: 
+      - name: history
+        usages:
+          - python crawl.py history [--quiet] [--today] [--force]
+      - name: etfs
+        usages:
+          - python crawl.py etfs [--quiet]
+      - name: dividends
+        usages:
+          - python crawl.py dividends [--quiet]
+      - name: tech
+        usages:
+          - python crawl.py tech 
+      - name: twse
+        usages:
+          - python crawl.py twse --ym 2024-05
+          - python crawl.py twse --ym 2024-05 -s 2330.TW
+      - name: tpex
+        usages:
+          - python crawl.py tpex --ym 2024-05
+          - python crawl.py tpex --ym 2024-05 -s 8284.TWO 
+      - name: stockinfo
+        usages:
+          - python crawl.py stockinfo -d 2024-09-11
+          - python crawl.py stockinfo -d 2024-09-11 --quiet 
+      - name: chip
+        usages:
+          - python crawl.py chip -d 2024-10-28
+
+

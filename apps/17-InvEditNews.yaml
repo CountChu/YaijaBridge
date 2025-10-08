@@ -1,0 +1,22 @@
+- packageName: InvEditNews
+  appName: edit
+  appExpandedName: edit
+  appDescription: The app append news from gemini-news into inv-news.
+  usages:
+    - python edit.py -c config.yaml COMMAND
+  template:
+    python: temp-03.py
+    config: temp-03.yaml
+    pythonCommand: temp-03-cmd.py
+  prompt: prompt-01.md
+
+  templateParams:
+    commands:
+    - name: add
+      usages:
+        - python edit.py add -d yyyy-mm-dd -t hh-mm -t type
+        - '    The command appends news from gemini-news into inv-news.'
+        - '    The date format is yyyy-mm-dd. Default is today.'
+        - '    The time format is hh-mm (24h).'
+        - '    The type is optional, if not provided, all types are appended.'
+        - '    The type can be one of the following: topics, holdings'

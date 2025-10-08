@@ -1,0 +1,21 @@
+- packageName: InvMcp
+  appName: mcp
+  appExpandedName: mcp 
+  appDescription: The app build prompts of investment for MCP.
+  usages:
+    - python mcp.py -c config.yaml COMMAND
+  template: 
+    python: temp-02.py
+    config: temp-02.yaml
+    pythonCommand: temp-02-cmd.py
+  prompt: prompt-01.md
+  
+  templateParams:
+    commands: 
+    - name: gen
+      usages:
+        - python mcp.py gen -t md
+        - 'Example:'
+        - '        python mcp.py gen -t md' 
+        - '        -t is the type of output, e.g., md for Markdown'
+

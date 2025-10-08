@@ -1,0 +1,11 @@
+apps:
+  - packageName: InvDividend 
+    appName: dividend
+    appExpandedName: Dividend 
+    appDescription: The app report dividend from a JSON file.
+    usages: 
+      - python dividend.py -c config.yaml
+    template: temp-01.py
+    prompt: prompt-01.md
+
+    #templateParams:

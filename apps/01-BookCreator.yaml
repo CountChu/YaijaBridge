@@ -1,0 +1,12 @@
+- packageName: BookCreator 
+  appName: create-books
+  appExpandedName: Create Books 
+  appDescription: The app creates book directories from a JSON file.
+  usages: 
+    - python create-books.py -c config.yaml --check  --force
+  template: temp-01.py
+  prompt: prompt-01.md
+
+
+
+
